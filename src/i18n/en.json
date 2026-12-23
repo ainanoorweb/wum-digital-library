@@ -388,7 +388,7 @@
     "what": "What is kept",
     "whatText": "Your settings, the demo account you picked, and what you do with it: loans, notes, bookings and requests.",
     "where": "Where it is kept",
-    "whereText": "Only in this browser. The preview has no server, sets no tracking cookies and loads no analytics.",
+    "whereText": "Only in this browser. The preview has no server, sets no tracking cookies and loads no analytics. The anthem video comes from YouTube, which can collect data under its own policy once you press play.",
     "reading": "Your reading history",
     "readingText": "What you read is private. Reviews are the only part of your reading that other readers see.",
     "live": "When the library goes live",
@@ -980,5 +980,28 @@
     "wishlist": "Wishlist",
     "price": "Price in rupees",
     "pledged": "Pledged"
+  },
+  "gallery": {
+    "title": "Inside the library",
+    "text": "The Central Library at Mattital Campus: open shelves, quiet tables and a desk that knows where everything is.",
+    "credit": "Photographs: The Women University Multan, wum.edu.pk",
+    "open": "Enlarge: {{name}}",
+    "building": "Central Library, Mattital Campus",
+    "stacks": "Open shelves by subject",
+    "reading": "Reading area",
+    "collection": "Book collection",
+    "journals": "Journal section",
+    "desk": "Circulation desk",
+    "theses": "Thesis section",
+    "newspapers": "Newspaper section",
+    "lab": "IT lab"
+  },
+  "anthem": {
+    "title": "The university anthem",
+    "text": "Knowledge, contemplation, reflection: hear the anthem of The Women University Multan.",
+    "play": "Play the anthem",
+    "video": "The Women University Multan Anthem",
+    "note": "Plays from YouTube, which only loads when you press play.",
+    "link": "Watch on the university’s YouTube channel"
   }
 }

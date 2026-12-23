@@ -9,6 +9,8 @@ import { useT } from '@/i18n';
 const DayInLibrary = lazy(() =>
   import('@/features/home/DayInLibrary').then((m) => ({ default: m.DayInLibrary })),
 );
+const Gallery = lazy(() => import('@/features/home/Gallery').then((m) => ({ default: m.Gallery })));
+const Anthem = lazy(() => import('@/features/home/Anthem').then((m) => ({ default: m.Anthem })));
 const sections = () => import('@/features/home/Sections');
 const QuickLinks = lazy(() => sections().then((m) => ({ default: m.QuickLinks })));
 const SkyTeaser = lazy(() => sections().then((m) => ({ default: m.SkyTeaser })));
@@ -29,6 +31,12 @@ export default function Home() {
           <QuickLinks />
         </Suspense>
       </div>
+      <WhenNear minHeight="56rem">
+        <Suspense fallback={<div className="h-[56rem]" />}>
+          <Gallery />
+          <Anthem />
+        </Suspense>
+      </WhenNear>
       <WhenNear minHeight="42rem">
         <Suspense fallback={<div className="h-[42rem]" />}>
           <DayInLibrary />

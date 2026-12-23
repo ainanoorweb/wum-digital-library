@@ -25,6 +25,7 @@ Everything you do is kept in your own browser. **Privacy > Erase my demo data** 
 - **Ilm Constellation:** the collection as a 3D sky, with a flat, keyboard-friendly map for phones, reduced motion and Lite mode.
 - **Shelf Finder:** turns a call number into a route on the floor map.
 - **Library pulse:** open or closed in Karachi time, and seats per floor (simulated).
+- **Inside the library** photo gallery and the **university anthem** on the home page.
 - **Her Research** wall and **Multan Heritage** archive with deep zoom.
 - **My Library:** loans, holds, fines, reading streak, reader with highlights and notes, cabin booking with approvals, thesis journey, reading circles, past papers, course reserves and requests.
 - **Librarian desk:** approvals, circulation, catalogue, readers, announcements, events, wishlist and charts.
@@ -126,6 +127,7 @@ The demo sign-in protects nothing. Do not load real reader records until a serve
 **People and brand**
 
 - [ ] Official WUM logo (SVG), and approval for the library sub-brand
+- [ ] Written permission to use the university's photos and anthem here
 - [ ] High-quality photos of both libraries, and a 360 degree photo of the reading hall
 - [ ] A named content owner in the library for news, events and new arrivals
 - [ ] An IT contact for deployment, backups and security updates

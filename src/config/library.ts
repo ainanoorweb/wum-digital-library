@@ -45,3 +45,6 @@ export const rooms = [
 ] as const;
 
 export const slots = ['08:00', '09:30', '11:00', '12:30', '14:30'] as const;
+
+/** "The Women University Multan Anthem" on the university's official YouTube channel. */
+export const anthemVideoId = 'X07NBZc3PRQ';

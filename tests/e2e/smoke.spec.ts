@@ -211,3 +211,31 @@ for (const next of ['//example.com', '/\\example.com', '/\t/example.com', 'https
     await page.getByRole('button', { name: /^Student/ }).click();
     await expect(page).toHaveURL(/wum-digital-library\/my$/);
   });
+test('shows the library photos and loads the anthem only on request', async ({ page }) => {
+  const errors = watch(page);
+  const video: string[] = [];
+  await page.route(/youtube/, (route) => {
+    video.push(route.request().url());
+    return route.fulfill({ contentType: 'text/html', body: '<title>video</title>' });
+  });
+  await prepare(page);
+  await page.goto('');
+  const gallery = page.getByRole('region', { name: 'Inside the library' });
+  await expect(async () => {
+    await page.mouse.wheel(0, 500);
+    await expect(gallery).toBeVisible({ timeout: 300 });
+  }).toPass();
+  await gallery.scrollIntoViewIfNeeded();
+  await gallery.getByRole('button', { name: 'Enlarge: Reading area' }).click();
+  const box = page.getByRole('dialog');
+  await expect(box.getByRole('img', { name: 'Reading area' })).toBeVisible();
+  await box.getByRole('button', { name: 'Next' }).click();
+  await expect(box.getByRole('img', { name: 'Open shelves by subject' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(box).toBeHidden();
+  expect(video).toEqual([]);
+  await page.getByRole('button', { name: 'Play the anthem' }).click();
+  await expect(page.getByTitle('The Women University Multan Anthem')).toBeVisible();
+  await expect.poll(() => video[0]).toContain('X07NBZc3PRQ');
+  expect(errors).toEqual([]);
+});

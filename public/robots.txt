@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /wum-digital-library/my
+Disallow: /wum-digital-library/admin
+
+Sitemap: https://ainanoorweb.github.io/wum-digital-library/sitemap.xml

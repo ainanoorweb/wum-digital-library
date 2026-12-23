@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WUM Digital Library | The Women University Multan</title>
+    <meta
+      name="description"
+      content="Search books, theses, databases and past papers at The Women University Multan. In English and Urdu. Preview on sample data."
+    />
+    <meta name="theme-color" content="#F6F0E3" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WUM Digital Library" />
+    <meta property="og:title" content="WUM Digital Library | The Women University Multan" />
+    <meta
+      property="og:description"
+      content="Search books, theses, databases and past papers at The Women University Multan. In English and Urdu. Preview on sample data."
+    />
+    <meta property="og:url" content="https://ainanoorweb.github.io/wum-digital-library/" />
+    <link rel="canonical" href="https://ainanoorweb.github.io/wum-digital-library/" />
+    <meta property="og:image" content="https://ainanoorweb.github.io/wum-digital-library/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/brand/icon-192.png" />
+    <script>
+      // Applies saved language and theme before first paint, so neither flashes.
+      try {
+        var p = JSON.parse(localStorage.getItem('wum-library-prefs') || '{}').state || {};
+        var d = document.documentElement;
+        d.dataset.theme = p.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (p.lang === 'ur') {
+          d.lang = 'ur';
+          d.dir = 'rtl';
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript
+      >This site needs JavaScript. For help, visit the library desk at the Katchery or Mattital
+      campus.</noscript
+    >
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

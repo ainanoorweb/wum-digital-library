@@ -1,0 +1,290 @@
+[
+ {
+  "id": "english",
+  "name": {
+   "en": "English Literature",
+   "ur": "انگریزی ادب"
+  },
+  "color": "#2346A8",
+  "ddc": "820",
+  "keywords": [
+   "novel",
+   "poetry",
+   "criticism",
+   "postcolonial",
+   "narrative"
+  ]
+ },
+ {
+  "id": "urdu",
+  "name": {
+   "en": "Urdu",
+   "ur": "اردو"
+  },
+  "color": "#A8436A",
+  "ddc": "891.439",
+  "keywords": [
+   "ghazal",
+   "nazm",
+   "afsana",
+   "tanqeed",
+   "adab"
+  ]
+ },
+ {
+  "id": "saraiki",
+  "name": {
+   "en": "Saraiki",
+   "ur": "سرائیکی"
+  },
+  "color": "#C65A3A",
+  "ddc": "891.419",
+  "keywords": [
+   "kafi",
+   "folk",
+   "dohra",
+   "wasaib",
+   "lok adab"
+  ]
+ },
+ {
+  "id": "islamic",
+  "name": {
+   "en": "Islamic Studies",
+   "ur": "علوم اسلامیہ"
+  },
+  "color": "#1F7A6F",
+  "ddc": "297",
+  "keywords": [
+   "quran",
+   "hadith",
+   "seerah",
+   "fiqh",
+   "tasawwuf"
+  ]
+ },
+ {
+  "id": "economics",
+  "name": {
+   "en": "Economics",
+   "ur": "معاشیات"
+  },
+  "color": "#8A6415",
+  "ddc": "330",
+  "keywords": [
+   "development",
+   "trade",
+   "labour",
+   "microfinance",
+   "inflation"
+  ]
+ },
+ {
+  "id": "business",
+  "name": {
+   "en": "Business Administration",
+   "ur": "بزنس ایڈمنسٹریشن"
+  },
+  "color": "#3B5FA0",
+  "ddc": "658",
+  "keywords": [
+   "management",
+   "marketing",
+   "entrepreneurship",
+   "finance",
+   "strategy"
+  ]
+ },
+ {
+  "id": "psychology",
+  "name": {
+   "en": "Psychology",
+   "ur": "نفسیات"
+  },
+  "color": "#7A3F78",
+  "ddc": "150",
+  "keywords": [
+   "cognition",
+   "wellbeing",
+   "therapy",
+   "behaviour",
+   "development"
+  ]
+ },
+ {
+  "id": "sociology",
+  "name": {
+   "en": "Sociology",
+   "ur": "سماجیات"
+  },
+  "color": "#9A4A32",
+  "ddc": "301",
+  "keywords": [
+   "gender",
+   "family",
+   "community",
+   "migration",
+   "class"
+  ]
+ },
+ {
+  "id": "statistics",
+  "name": {
+   "en": "Statistics",
+   "ur": "شماریات"
+  },
+  "color": "#2E6F8E",
+  "ddc": "519.5",
+  "keywords": [
+   "regression",
+   "sampling",
+   "inference",
+   "probability",
+   "survey"
+  ]
+ },
+ {
+  "id": "cs",
+  "name": {
+   "en": "Computer Science",
+   "ur": "کمپیوٹر سائنس"
+  },
+  "color": "#1B3A8C",
+  "ddc": "004",
+  "keywords": [
+   "algorithms",
+   "programming",
+   "machine learning",
+   "data structures",
+   "software"
+  ]
+ },
+ {
+  "id": "it",
+  "name": {
+   "en": "Information Technology",
+   "ur": "انفارمیشن ٹیکنالوجی"
+  },
+  "color": "#25807A",
+  "ddc": "005.7",
+  "keywords": [
+   "networks",
+   "databases",
+   "security",
+   "cloud",
+   "systems"
+  ]
+ },
+ {
+  "id": "chemistry",
+  "name": {
+   "en": "Chemistry",
+   "ur": "کیمیا"
+  },
+  "color": "#8C5A12",
+  "ddc": "540",
+  "keywords": [
+   "organic",
+   "spectroscopy",
+   "catalysis",
+   "green chemistry",
+   "analysis"
+  ]
+ },
+ {
+  "id": "botany",
+  "name": {
+   "en": "Botany",
+   "ur": "نباتیات"
+  },
+  "color": "#3D7A3A",
+  "ddc": "580",
+  "keywords": [
+   "plants",
+   "ecology",
+   "mango",
+   "ethnobotany",
+   "physiology"
+  ]
+ },
+ {
+  "id": "zoology",
+  "name": {
+   "en": "Zoology",
+   "ur": "حیوانیات"
+  },
+  "color": "#7A5B2E",
+  "ddc": "590",
+  "keywords": [
+   "animals",
+   "entomology",
+   "wildlife",
+   "fisheries",
+   "parasitology"
+  ]
+ },
+ {
+  "id": "mathematics",
+  "name": {
+   "en": "Mathematics",
+   "ur": "ریاضی"
+  },
+  "color": "#4A3F9A",
+  "ddc": "510",
+  "keywords": [
+   "algebra",
+   "topology",
+   "analysis",
+   "geometry",
+   "number theory"
+  ]
+ },
+ {
+  "id": "education",
+  "name": {
+   "en": "Education",
+   "ur": "تعلیم"
+  },
+  "color": "#B04A2A",
+  "ddc": "370",
+  "keywords": [
+   "pedagogy",
+   "curriculum",
+   "assessment",
+   "literacy",
+   "teacher training"
+  ]
+ },
+ {
+  "id": "finearts",
+  "name": {
+   "en": "Fine Arts",
+   "ur": "فنون لطیفہ"
+  },
+  "color": "#C04A6A",
+  "ddc": "745",
+  "keywords": [
+   "kashi",
+   "miniature",
+   "calligraphy",
+   "design",
+   "textile"
+  ]
+ },
+ {
+  "id": "homeec",
+  "name": {
+   "en": "Home Economics",
+   "ur": "ہوم اکنامکس"
+  },
+  "color": "#6A6A20",
+  "ddc": "640",
+  "keywords": [
+   "nutrition",
+   "textiles",
+   "family",
+   "interior",
+   "child care"
+  ]
+ }
+]

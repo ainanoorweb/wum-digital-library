@@ -1,0 +1,206 @@
+[
+ {
+  "id": "e01",
+  "type": "workshop",
+  "inDays": 2,
+  "time": "11:00",
+  "campus": "katchery",
+  "title": {
+   "en": "Finding articles in HEC databases",
+   "ur": "ایچ ای سی ڈیٹا بیسز میں مضامین کی تلاش"
+  },
+  "description": {
+   "en": "A hands-on hour with ScienceDirect, JSTOR and search operators.",
+   "ur": "سائنس ڈائریکٹ، جے اسٹور اور تلاش کے طریقوں پر عملی نشست۔"
+  },
+  "seats": 20,
+  "sample": true
+ },
+ {
+  "id": "e02",
+  "type": "circle",
+  "inDays": 4,
+  "time": "12:00",
+  "campus": "mattital",
+  "title": {
+   "en": "Reading Circle: Neeli Eentein",
+   "ur": "مطالعہ حلقہ: نیلی اینٹیں"
+  },
+  "description": {
+   "en": "Bring one passage you would read aloud to a friend.",
+   "ur": "ایک اقتباس ساتھ لائیں جو آپ کسی سہیلی کو سنانا چاہیں۔"
+  },
+  "seats": 27,
+  "sample": true
+ },
+ {
+  "id": "e03",
+  "type": "workshop",
+  "inDays": 6,
+  "time": "10:00",
+  "campus": "mattital",
+  "title": {
+   "en": "Citing without tears: APA 7",
+   "ur": "حوالہ نویسی: اے پی اے 7"
+  },
+  "description": {
+   "en": "Build a clean reference list from your own sources.",
+   "ur": "اپنے ذرائع سے درست فہرستِ حوالہ جات بنائیں۔"
+  },
+  "seats": 34,
+  "sample": true
+ },
+ {
+  "id": "e04",
+  "type": "orientation",
+  "inDays": 8,
+  "time": "09:30",
+  "campus": "katchery",
+  "title": {
+   "en": "Library orientation for new MPhil scholars",
+   "ur": "نئی ایم فل اسکالرز کے لیے لائبریری تعارف"
+  },
+  "description": {
+   "en": "Cabins, databases and the thesis deposit process.",
+   "ur": "کیبن، ڈیٹا بیس اور مقالہ جمع کرانے کا طریقہ۔"
+  },
+  "seats": 41,
+  "sample": true
+ },
+ {
+  "id": "e05",
+  "type": "talk",
+  "inDays": 11,
+  "time": "11:30",
+  "campus": "katchery",
+  "title": {
+   "en": "Author talk: writing from the old city",
+   "ur": "مصنفہ سے گفتگو: پرانے شہر سے لکھنا"
+  },
+  "description": {
+   "en": "A sample alumna event with questions from students.",
+   "ur": "سابقہ طالبہ کے ساتھ نمونہ تقریب، طالبات کے سوالات کے ساتھ۔"
+  },
+  "seats": 48,
+  "sample": true
+ },
+ {
+  "id": "e06",
+  "type": "exhibition",
+  "inDays": 14,
+  "time": "09:00",
+  "campus": "katchery",
+  "title": {
+   "en": "Blue Hands: kashi pattern exhibition",
+   "ur": "نیلے ہاتھ: کاشی نقوش کی نمائش"
+  },
+  "description": {
+   "en": "Drawings and tile patterns by Fine Arts students.",
+   "ur": "فنون لطیفہ کی طالبات کے خاکے اور ٹائل نقوش۔"
+  },
+  "seats": 25,
+  "sample": true
+ },
+ {
+  "id": "e07",
+  "type": "workshop",
+  "inDays": 17,
+  "time": "14:45",
+  "campus": "mattital",
+  "title": {
+   "en": "Research data in a spreadsheet, properly",
+   "ur": "اسپریڈ شیٹ میں تحقیقی ڈیٹا"
+  },
+  "description": {
+   "en": "Tidy tables, codebooks and backups.",
+   "ur": "صاف جدولیں، کوڈ بک اور بیک اپ۔"
+  },
+  "seats": 32,
+  "sample": true
+ },
+ {
+  "id": "e08",
+  "type": "circle",
+  "inDays": 20,
+  "time": "12:00",
+  "campus": "katchery",
+  "title": {
+   "en": "Saraiki poetry hour",
+   "ur": "سرائیکی شاعری کی نشست"
+  },
+  "description": {
+   "en": "Listen, recite or simply sit in.",
+   "ur": "سنیں، سنائیں یا بس شریک ہوں۔"
+  },
+  "seats": 39,
+  "sample": true
+ },
+ {
+  "id": "e09",
+  "type": "workshop",
+  "inDays": 24,
+  "time": "11:00",
+  "campus": "katchery",
+  "title": {
+   "en": "Avoiding plagiarism: reading a similarity report",
+   "ur": "سرقہ سے بچاؤ: مماثلت رپورٹ کو سمجھنا"
+  },
+  "description": {
+   "en": "What the percentage means and what to fix.",
+   "ur": "فیصد کا مطلب کیا ہے اور کیا درست کرنا ہے۔"
+  },
+  "seats": 46,
+  "sample": true
+ },
+ {
+  "id": "e10",
+  "type": "talk",
+  "inDays": 28,
+  "time": "10:30",
+  "campus": "mattital",
+  "title": {
+   "en": "Careers in libraries and archives",
+   "ur": "لائبریری اور آرکائیو میں کیریئر"
+  },
+  "description": {
+   "en": "A conversation with working librarians.",
+   "ur": "لائبریرین خواتین کے ساتھ گفتگو۔"
+  },
+  "seats": 23,
+  "sample": true
+ },
+ {
+  "id": "e11",
+  "type": "orientation",
+  "inDays": 32,
+  "time": "09:30",
+  "campus": "mattital",
+  "title": {
+   "en": "Library tour in Urdu and Saraiki",
+   "ur": "اردو اور سرائیکی میں لائبریری کا دورہ"
+  },
+  "description": {
+   "en": "A slow walk through every section.",
+   "ur": "ہر شعبے کا آرام سے دورہ۔"
+  },
+  "seats": 30,
+  "sample": true
+ },
+ {
+  "id": "e12",
+  "type": "exhibition",
+  "inDays": 39,
+  "time": "09:00",
+  "campus": "mattital",
+  "title": {
+   "en": "Letters home: hostel life in writing",
+   "ur": "گھر کے نام خط: ہاسٹل کی زندگی"
+  },
+  "description": {
+   "en": "Student letters and photographs, shared with consent.",
+   "ur": "طالبات کے خطوط اور تصاویر، ان کی اجازت سے۔"
+  },
+  "seats": 37,
+  "sample": true
+ }
+]

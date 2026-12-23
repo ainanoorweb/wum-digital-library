@@ -1,0 +1,170 @@
+[
+ {
+  "id": "hours",
+  "q": {
+   "en": "What are the library timings?",
+   "ur": "لائبریری کے اوقات کیا ہیں؟"
+  },
+  "a": {
+   "en": "The libraries open Monday to Friday, 8:00 to 16:00, with a prayer and lunch break from 13:30 to 14:30. They are closed on Saturday and Sunday.",
+   "ur": "لائبریریاں پیر سے جمعہ صبح 8 بجے سے شام 4 بجے تک کھلی ہیں۔ نماز اور کھانے کا وقفہ 1:30 سے 2:30 تک ہے۔ ہفتہ اور اتوار کو بند رہتی ہیں۔"
+  },
+  "keywords": "timings open close hours time break prayer friday اوقات وقت کھلی بند"
+ },
+ {
+  "id": "borrow",
+  "q": {
+   "en": "How many books can I borrow?",
+   "ur": "میں کتنی کتابیں لے سکتی ہوں؟"
+  },
+  "a": {
+   "en": "In this preview, undergraduates can borrow 3 books, MPhil and PhD scholars 5, and faculty 10. The library will confirm the final limits.",
+   "ur": "اس پیش منظر میں انڈر گریجویٹ طالبات 3، ایم فل اور پی ایچ ڈی اسکالرز 5 اور اساتذہ 10 کتابیں لے سکتی ہیں۔ حتمی حد لائبریری طے کرے گی۔"
+  },
+  "keywords": "borrow limit issue how many books loan کتنی اجراء"
+ },
+ {
+  "id": "renew",
+  "q": {
+   "en": "How do I renew a book?",
+   "ur": "کتاب کی تجدید کیسے کروں؟"
+  },
+  "a": {
+   "en": "Open My Library, find the book under On loan to you and choose Renew. You can renew twice, before the due date, unless another reader has placed a hold.",
+   "ur": "میری لائبریری کھولیں، موجودہ کتب میں کتاب تلاش کریں اور تجدید پر کلک کریں۔ اگر کسی اور نے کتاب محفوظ نہ کی ہو تو دو بار تجدید ہو سکتی ہے۔"
+  },
+  "keywords": "renew extend due date تجدید مدت"
+ },
+ {
+  "id": "fine",
+  "q": {
+   "en": "What is the fine for a late book?",
+   "ur": "دیر سے واپسی پر جرمانہ کتنا ہے؟"
+  },
+  "a": {
+   "en": "The preview uses a sample rate of Rs 5 per day per book. The library sets the real rate.",
+   "ur": "پیش منظر میں نمونہ شرح 5 روپے فی دن فی کتاب ہے۔ اصل شرح لائبریری طے کرتی ہے۔"
+  },
+  "keywords": "fine late overdue penalty charge جرمانہ دیر"
+ },
+ {
+  "id": "offcampus",
+  "q": {
+   "en": "Can I use HEC databases from home?",
+   "ur": "کیا میں گھر سے ایچ ای سی ڈیٹا بیس استعمال کر سکتی ہوں؟"
+  },
+  "a": {
+   "en": "HEC Digital Library access is based on the campus network, so subscribed databases open on campus only. The Remote Access Hub lists what works from anywhere and how to request an article.",
+   "ur": "ایچ ای سی ڈیجیٹل لائبریری کیمپس نیٹ ورک پر چلتی ہے، اس لیے سبسکرائب شدہ ڈیٹا بیس صرف کیمپس پر کھلتے ہیں۔ ریموٹ رسائی مرکز بتاتا ہے کہ کہیں سے بھی کیا کھلتا ہے اور مضمون کی درخواست کیسے کریں۔"
+  },
+  "keywords": "home off campus remote access database hec vpn گھر کیمپس رسائی"
+ },
+ {
+  "id": "cabin",
+  "q": {
+   "en": "Who can book a research cabin?",
+   "ur": "تحقیقی کیبن کون بک کر سکتا ہے؟"
+  },
+  "a": {
+   "en": "MPhil and PhD scholars can request a cabin. The department head approves it first, then the librarian confirms. Group rooms are open to every member.",
+   "ur": "ایم فل اور پی ایچ ڈی اسکالرز کیبن کی درخواست دے سکتی ہیں۔ پہلے صدرِ شعبہ منظوری دیتی ہیں، پھر لائبریرین تصدیق کرتی ہیں۔ گروپ روم ہر رکن کے لیے ہیں۔"
+  },
+  "keywords": "cabin room book booking study کیبن کمرہ بکنگ"
+ },
+ {
+  "id": "member",
+  "q": {
+   "en": "How do I become a member?",
+   "ur": "رکنیت کیسے حاصل کروں؟"
+  },
+  "a": {
+   "en": "Bring your university card and one photograph to the circulation desk, or complete the membership form there. Membership is free for enrolled students and staff.",
+   "ur": "یونیورسٹی کارڈ اور ایک تصویر لے کر سرکولیشن ڈیسک پر آئیں یا وہاں رکنیت فارم پُر کریں۔ طالبات اور عملے کے لیے رکنیت مفت ہے۔"
+  },
+  "keywords": "member membership join register card رکنیت کارڈ"
+ },
+ {
+  "id": "find",
+  "q": {
+   "en": "How do I find a book on the shelf?",
+   "ur": "شیلف پر کتاب کیسے تلاش کروں؟"
+  },
+  "a": {
+   "en": "Open the book's page and choose Find on shelf. The floor map lights up the shelf and draws the path from the entrance.",
+   "ur": "کتاب کا صفحہ کھولیں اور شیلف پر تلاش کریں کا انتخاب کریں۔ نقشہ شیلف کو روشن کرے گا اور داخلی دروازے سے راستہ دکھائے گا۔"
+  },
+  "keywords": "find shelf locate call number map where شیلف نقشہ کہاں"
+ },
+ {
+  "id": "thesis",
+  "q": {
+   "en": "How do I deposit my thesis?",
+   "ur": "میں اپنا مقالہ کیسے جمع کراؤں؟"
+  },
+  "a": {
+   "en": "Use Thesis Journey in My Library. It tracks the draft, similarity check, supervisor approval and library deposit in one timeline.",
+   "ur": "میری لائبریری میں مقالہ سفر استعمال کریں۔ یہ مسودہ، مماثلت جانچ، نگران کی منظوری اور لائبریری میں جمع کرانے کا ریکارڈ رکھتا ہے۔"
+  },
+  "keywords": "thesis deposit submit dissertation مقالہ جمع"
+ },
+ {
+  "id": "plagiarism",
+  "q": {
+   "en": "How do I get a plagiarism check?",
+   "ur": "سرقہ کی جانچ کیسے ہوگی؟"
+  },
+  "a": {
+   "en": "Request it from Thesis Journey or the Services page. The library runs the check and shares the similarity report with you and your supervisor.",
+   "ur": "مقالہ سفر یا خدمات کے صفحے سے درخواست دیں۔ لائبریری جانچ کر کے رپورٹ آپ اور آپ کی نگران کو بھیجے گی۔"
+  },
+  "keywords": "plagiarism similarity turnitin check سرقہ مماثلت"
+ },
+ {
+  "id": "ill",
+  "q": {
+   "en": "Can you get a book the library does not have?",
+   "ur": "کیا آپ ایسی کتاب منگوا سکتے ہیں جو یہاں نہیں؟"
+  },
+  "a": {
+   "en": "Yes. Send an interlibrary loan or a purchase suggestion from My Library, Requests, and follow its status there.",
+   "ur": "جی ہاں۔ میری لائبریری میں درخواستیں کھول کر بین الکتب خانہ اجراء یا خریداری کی تجویز بھیجیں اور وہیں صورتحال دیکھیں۔"
+  },
+  "keywords": "ill interlibrary loan request purchase suggest article خریداری درخواست"
+ },
+ {
+  "id": "lost",
+  "q": {
+   "en": "I lost a library book. What now?",
+   "ur": "مجھ سے کتاب گم ہو گئی ہے، اب کیا کروں؟"
+  },
+  "a": {
+   "en": "Tell the circulation desk as soon as you can. You can usually replace the same title or pay its current price.",
+   "ur": "جتنی جلدی ہو سکے سرکولیشن ڈیسک کو بتائیں۔ عموماً وہی کتاب یا اس کی موجودہ قیمت جمع کرائی جا سکتی ہے۔"
+  },
+  "keywords": "lost damaged missing replace گم خراب"
+ },
+ {
+  "id": "print",
+  "q": {
+   "en": "Can I print or photocopy?",
+   "ur": "کیا پرنٹ یا فوٹو کاپی ہو سکتی ہے؟"
+  },
+  "a": {
+   "en": "Yes, within copyright limits. Ask at the desk on either campus for current rates.",
+   "ur": "جی ہاں، کاپی رائٹ کی حد میں۔ موجودہ نرخ کے لیے کسی بھی کیمپس کے ڈیسک سے پوچھیں۔"
+  },
+  "keywords": "print photocopy scan copy پرنٹ فوٹو کاپی"
+ },
+ {
+  "id": "privacy",
+  "q": {
+   "en": "Who can see what I read?",
+   "ur": "میرا مطالعہ کون دیکھ سکتا ہے؟"
+  },
+  "a": {
+   "en": "Only you. In this preview all activity stays in your own browser, and you can clear it at any time.",
+   "ur": "صرف آپ۔ اس پیش منظر میں تمام سرگرمی آپ کے اپنے براؤزر میں رہتی ہے اور آپ اسے کسی بھی وقت مٹا سکتی ہیں۔"
+  },
+  "keywords": "privacy history data see reading رازداری"
+ }
+]

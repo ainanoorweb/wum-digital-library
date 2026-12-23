@@ -1,0 +1,242 @@
+[
+ {
+  "id": "p001",
+  "type": "paper",
+  "subject": "cs",
+  "title": "A Small Corpus for a Large Voice: Collecting Saraiki Speech",
+  "author": "Dr. Ayesha Leghari",
+  "year": 2024,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p002",
+  "type": "paper",
+  "subject": "botany",
+  "title": "Water Use of Young Mango Orchards under Drip Irrigation",
+  "author": "Dr. Sana Shah",
+  "year": 2023,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p003",
+  "type": "paper",
+  "subject": "finearts",
+  "title": "Pattern Memory: How Kashi Artisans Teach",
+  "author": "Dr. Nimra Gardezi",
+  "year": 2025,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p004",
+  "type": "paper",
+  "subject": "psychology",
+  "title": "Peer Support Circles on a Women's Campus",
+  "author": "Dr. Fatima Malik",
+  "year": 2024,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p005",
+  "type": "paper",
+  "subject": "chemistry",
+  "title": "Cobalt Recovery from Glaze Workshop Waste",
+  "author": "Dr. Zainab Tariq",
+  "year": 2022,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p006",
+  "type": "paper",
+  "subject": "economics",
+  "title": "The Price of a Commute: Transport Costs and Enrolment",
+  "author": "Dr. Saba Hashmi",
+  "year": 2025,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p007",
+  "type": "paper",
+  "subject": "sociology",
+  "title": "Courtyard Conversations as Method",
+  "author": "Dr. Hira Naqvi",
+  "year": 2021,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p008",
+  "type": "paper",
+  "subject": "education",
+  "title": "Reading Aloud in Two Languages",
+  "author": "Dr. Amna Yousaf",
+  "year": 2023,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p009",
+  "type": "paper",
+  "subject": "statistics",
+  "title": "Estimating Literacy Where Surveys Stop",
+  "author": "Dr. Tayyaba Javed",
+  "year": 2022,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p010",
+  "type": "paper",
+  "subject": "mathematics",
+  "title": "Star Polygons and the Tiles of Multan",
+  "author": "Dr. Iqra Qureshi",
+  "year": 2024,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p011",
+  "type": "paper",
+  "subject": "zoology",
+  "title": "Solitary Bees of the Cantonment Gardens",
+  "author": "Dr. Bushra Akram",
+  "year": 2023,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "p012",
+  "type": "paper",
+  "subject": "english",
+  "title": "Letters as Archive in Women's Fiction",
+  "author": "Dr. Uzma Khan",
+  "year": 2022,
+  "note": {
+   "en": "Faculty paper (sample record)",
+   "ur": "فیکلٹی مقالہ (نمونہ اندراج)"
+  }
+ },
+ {
+  "id": "a001",
+  "type": "alumna",
+  "subject": "english",
+  "author": "Farah Naqvi",
+  "title": "The Unposted Letters of Hussain Agahi",
+  "year": 2008,
+  "note": {
+   "en": "Novelist and former debating captain",
+   "ur": "ناول نگار اور سابقہ ڈیبیٹنگ کپتان"
+  }
+ },
+ {
+  "id": "a002",
+  "type": "alumna",
+  "subject": "cs",
+  "author": "Hina Rehman",
+  "title": "Algorithms at the Loom",
+  "year": 2010,
+  "note": {
+   "en": "Software engineer who writes for beginners",
+   "ur": "سافٹ ویئر انجینئر، نئے سیکھنے والوں کے لیے لکھتی ہیں"
+  }
+ },
+ {
+  "id": "a003",
+  "type": "alumna",
+  "subject": "finearts",
+  "author": "Sheeba Naqqash",
+  "title": "Kashi: The Blue Hands of Multan",
+  "year": 2012,
+  "note": {
+   "en": "Ceramic artist and archivist",
+   "ur": "سیرامک آرٹسٹ اور محفوظ کار"
+  }
+ },
+ {
+  "id": "a004",
+  "type": "alumna",
+  "subject": "botany",
+  "author": "Zunaira Khokhar",
+  "title": "Mango: A Botanical Biography",
+  "year": 2014,
+  "note": {
+   "en": "Field botanist",
+   "ur": "ماہرِ نباتیات"
+  }
+ },
+ {
+  "id": "a005",
+  "type": "alumna",
+  "subject": "sociology",
+  "author": "Asma Hayat",
+  "title": "Daughters of the Canal Colonies",
+  "year": 2016,
+  "note": {
+   "en": "Oral historian",
+   "ur": "زبانی تاریخ کی محقق"
+  }
+ },
+ {
+  "id": "a006",
+  "type": "alumna",
+  "subject": "business",
+  "author": "Ayesha Lodhi",
+  "title": "From Kitchen Table to Company",
+  "year": 2018,
+  "note": {
+   "en": "Founder and mentor",
+   "ur": "کاروباری بانی اور رہنما"
+  }
+ },
+ {
+  "id": "a007",
+  "type": "alumna",
+  "subject": "education",
+  "author": "Rubina Naz",
+  "title": "Chalk, Tablet, Phone",
+  "year": 2020,
+  "note": {
+   "en": "Teacher trainer",
+   "ur": "اساتذہ کی تربیت کار"
+  }
+ },
+ {
+  "id": "a008",
+  "type": "alumna",
+  "subject": "urdu",
+  "author": "زہرہ حیات",
+  "title": "غزل کا آنگن",
+  "year": 2022,
+  "note": {
+   "en": "Poet and broadcaster",
+   "ur": "شاعرہ اور نشر کار"
+  }
+ }
+]

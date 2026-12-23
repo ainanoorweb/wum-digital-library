@@ -1,0 +1,106 @@
+[
+ {
+  "id": "s1",
+  "role": {
+   "en": "Chief Librarian",
+   "ur": "چیف لائبریرین"
+  },
+  "duties": {
+   "en": "Policy, collections and the library committee",
+   "ur": "پالیسی، ذخیرہ اور لائبریری کمیٹی"
+  },
+  "campus": "katchery",
+  "placeholder": true
+ },
+ {
+  "id": "s2",
+  "role": {
+   "en": "Deputy Librarian",
+   "ur": "ڈپٹی لائبریرین"
+  },
+  "duties": {
+   "en": "Daily running of the Mattital campus library",
+   "ur": "مٹی تل کیمپس لائبریری کا روزمرہ انتظام"
+  },
+  "campus": "mattital",
+  "placeholder": true
+ },
+ {
+  "id": "s3",
+  "role": {
+   "en": "Digital Resources Librarian",
+   "ur": "ڈیجیٹل وسائل لائبریرین"
+  },
+  "duties": {
+   "en": "HEC databases, remote access and this website",
+   "ur": "ایچ ای سی ڈیٹا بیس، ریموٹ رسائی اور یہ ویب سائٹ"
+  },
+  "campus": "katchery",
+  "placeholder": true
+ },
+ {
+  "id": "s4",
+  "role": {
+   "en": "Reference Librarian",
+   "ur": "ریفرنس لائبریرین"
+  },
+  "duties": {
+   "en": "Research help, citations and workshops",
+   "ur": "تحقیقی مدد، حوالہ جات اور ورکشاپس"
+  },
+  "campus": "katchery",
+  "placeholder": true
+ },
+ {
+  "id": "s5",
+  "role": {
+   "en": "Cataloguer",
+   "ur": "کیٹلاگر"
+  },
+  "duties": {
+   "en": "Call numbers, subjects and new arrivals",
+   "ur": "کال نمبر، موضوعات اور نئی کتابیں"
+  },
+  "campus": "katchery",
+  "placeholder": true
+ },
+ {
+  "id": "s6",
+  "role": {
+   "en": "Circulation Assistant",
+   "ur": "سرکولیشن اسسٹنٹ"
+  },
+  "duties": {
+   "en": "Loans, returns, renewals and fines",
+   "ur": "اجراء، واپسی، تجدید اور جرمانے"
+  },
+  "campus": "mattital",
+  "placeholder": true
+ },
+ {
+  "id": "s7",
+  "role": {
+   "en": "Thesis and Archive Officer",
+   "ur": "مقالہ و آرکائیو افسر"
+  },
+  "duties": {
+   "en": "Thesis deposit and the Multan Heritage Archive",
+   "ur": "مقالہ جمع کرانا اور ملتان ورثہ آرکائیو"
+  },
+  "campus": "katchery",
+  "placeholder": true
+ },
+ {
+  "id": "s8",
+  "role": {
+   "en": "IT Support",
+   "ur": "آئی ٹی سپورٹ"
+  },
+  "duties": {
+   "en": "Accounts, computers and printing",
+   "ur": "اکاؤنٹس، کمپیوٹر اور پرنٹنگ"
+  },
+  "campus": "mattital",
+  "placeholder": true
+ }
+]

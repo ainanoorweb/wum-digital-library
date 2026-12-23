@@ -1,0 +1,132 @@
+[
+ {
+  "id": "n01",
+  "daysAgo": 2,
+  "title": {
+   "en": "The preview of the new digital library is open",
+   "ur": "نئی ڈیجیٹل لائبریری کا پیش منظر دستیاب ہے"
+  },
+  "body": {
+   "en": "Try search, the Ilm Constellation and My Library with a demo account, then tell the library team what is missing.",
+   "ur": "تلاش، علم کہکشاں اور میری لائبریری کو ڈیمو اکاؤنٹ سے آزمائیں اور لائبریری ٹیم کو اپنی رائے دیں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n02",
+  "daysAgo": 5,
+  "title": {
+   "en": "Research cabins can now be requested online",
+   "ur": "تحقیقی کیبن کی آن لائن درخواست"
+  },
+  "body": {
+   "en": "MPhil and PhD scholars can pick a slot; the department head approves it in the same place.",
+   "ur": "ایم فل اور پی ایچ ڈی اسکالرز وقت منتخب کر سکتی ہیں اور صدرِ شعبہ وہیں منظوری دیتی ہیں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n03",
+  "daysAgo": 9,
+  "title": {
+   "en": "Fourteen new arrivals on the front shelf",
+   "ur": "سامنے کی شیلف پر چودہ نئی کتابیں"
+  },
+  "body": {
+   "en": "This month leans towards Fine Arts, Botany and new Urdu fiction.",
+   "ur": "اس ماہ فنون لطیفہ، نباتیات اور نئے اردو افسانے نمایاں ہیں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n04",
+  "daysAgo": 13,
+  "title": {
+   "en": "Library pages now read right to left in Urdu",
+   "ur": "لائبریری کے صفحات اب اردو میں بھی"
+  },
+  "body": {
+   "en": "Every menu, form and guide has an Urdu version set in Nastaliq.",
+   "ur": "ہر مینیو، فارم اور رہنما نستعلیق اردو میں دستیاب ہے۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n05",
+  "daysAgo": 18,
+  "title": {
+   "en": "Gift a Book wishlist is live",
+   "ur": "کتاب تحفہ کریں: فہرست جاری"
+  },
+  "body": {
+   "en": "Fifteen titles that students asked for are waiting for a donor.",
+   "ur": "طالبات کی مانگی ہوئی پندرہ کتابیں عطیہ کنندگان کی منتظر ہیں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n06",
+  "daysAgo": 23,
+  "title": {
+   "en": "Exam season: quiet hours on the first floor",
+   "ur": "امتحانات: پہلی منزل پر خاموشی کے اوقات"
+  },
+  "body": {
+   "en": "Group work moves to the ground floor until exams end.",
+   "ur": "امتحانات کے اختتام تک گروپ ورک زیریں منزل پر ہوگا۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n07",
+  "daysAgo": 30,
+  "title": {
+   "en": "Call for heritage material",
+   "ur": "ورثے کے مواد کی اپیل"
+  },
+  "body": {
+   "en": "Families with old photographs or manuscripts of Multan can contact the archive desk.",
+   "ur": "جن خاندانوں کے پاس ملتان کی پرانی تصاویر یا مخطوطات ہیں وہ آرکائیو ڈیسک سے رابطہ کریں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n08",
+  "daysAgo": 37,
+  "title": {
+   "en": "Reading Circles begin a new season",
+   "ur": "مطالعہ حلقوں کا نیا سلسلہ"
+  },
+  "body": {
+   "en": "Four circles, four books and one shared shelf of notes.",
+   "ur": "چار حلقے، چار کتابیں اور نوٹس کی ایک مشترکہ شیلف۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n09",
+  "daysAgo": 44,
+  "title": {
+   "en": "Low-bandwidth Lite mode added",
+   "ur": "کم انٹرنیٹ کے لیے لائٹ موڈ"
+  },
+  "body": {
+   "en": "Turn it on from the accessibility panel to save data on mobile.",
+   "ur": "موبائل پر ڈیٹا بچانے کے لیے اسے رسائی پینل سے آن کریں۔"
+  },
+  "sample": true
+ },
+ {
+  "id": "n10",
+  "daysAgo": 52,
+  "title": {
+   "en": "Past papers archive opens with sixty papers",
+   "ur": "گزشتہ پرچوں کا آرکائیو ساٹھ پرچوں کے ساتھ شروع"
+  },
+  "body": {
+   "en": "Sign in and filter by department, semester and year.",
+   "ur": "لاگ اِن کریں اور شعبہ، سمسٹر اور سال کے لحاظ سے تلاش کریں۔"
+  },
+  "sample": true
+ }
+]

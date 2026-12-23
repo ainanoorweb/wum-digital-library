@@ -1,0 +1,422 @@
+[
+ {
+  "id": "r01",
+  "name": "ScienceDirect",
+  "url": "https://www.sciencedirect.com",
+  "category": "journals",
+  "subjects": [
+   "chemistry",
+   "botany",
+   "zoology",
+   "mathematics",
+   "psychology"
+  ],
+  "description": {
+   "en": "Elsevier journals and book chapters across science and social science.",
+   "ur": "سائنس اور سماجی علوم کے جرائد اور کتابی ابواب۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r02",
+  "name": "JSTOR",
+  "url": "https://www.jstor.org",
+  "category": "journals",
+  "subjects": [
+   "english",
+   "sociology",
+   "economics",
+   "education",
+   "finearts"
+  ],
+  "description": {
+   "en": "Deep archive of humanities and social science journals.",
+   "ur": "انسانی اور سماجی علوم کے جرائد کا وسیع ذخیرہ۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r03",
+  "name": "SpringerLink",
+  "url": "https://link.springer.com",
+  "category": "journals",
+  "subjects": [
+   "mathematics",
+   "statistics",
+   "cs",
+   "botany",
+   "chemistry"
+  ],
+  "description": {
+   "en": "Journals, books and proceedings in science and technology.",
+   "ur": "سائنس اور ٹیکنالوجی کے جرائد، کتب اور کانفرنس مقالات۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r04",
+  "name": "Wiley Online Library",
+  "url": "https://onlinelibrary.wiley.com",
+  "category": "journals",
+  "subjects": [
+   "psychology",
+   "chemistry",
+   "business",
+   "education"
+  ],
+  "description": {
+   "en": "Multidisciplinary journals with strong social science cover.",
+   "ur": "کثیر الشعبہ جرائد، سماجی علوم پر خاص توجہ۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r05",
+  "name": "Taylor & Francis Online",
+  "url": "https://www.tandfonline.com",
+  "category": "journals",
+  "subjects": [
+   "education",
+   "sociology",
+   "english",
+   "homeec",
+   "business"
+  ],
+  "description": {
+   "en": "Peer-reviewed journals in education, society and the arts.",
+   "ur": "تعلیم، سماج اور فنون کے مستند جرائد۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r06",
+  "name": "Emerald Insight",
+  "url": "https://www.emerald.com",
+  "category": "journals",
+  "subjects": [
+   "business",
+   "economics",
+   "education"
+  ],
+  "description": {
+   "en": "Management, marketing and library science journals.",
+   "ur": "مینجمنٹ، مارکیٹنگ اور لائبریری سائنس کے جرائد۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r07",
+  "name": "IEEE Xplore",
+  "url": "https://ieeexplore.ieee.org",
+  "category": "proceedings",
+  "subjects": [
+   "cs",
+   "it",
+   "statistics"
+  ],
+  "description": {
+   "en": "Computing and engineering papers and standards.",
+   "ur": "کمپیوٹنگ اور انجینئرنگ کے مقالات اور معیارات۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r08",
+  "name": "ACM Digital Library",
+  "url": "https://dl.acm.org",
+  "category": "proceedings",
+  "subjects": [
+   "cs",
+   "it"
+  ],
+  "description": {
+   "en": "Computer science conference papers and magazines.",
+   "ur": "کمپیوٹر سائنس کی کانفرنسوں کے مقالات اور رسائل۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r09",
+  "name": "ACS Publications",
+  "url": "https://pubs.acs.org",
+  "category": "journals",
+  "subjects": [
+   "chemistry"
+  ],
+  "description": {
+   "en": "Journals of the American Chemical Society.",
+   "ur": "امریکن کیمیکل سوسائٹی کے جرائد۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r10",
+  "name": "Royal Society of Chemistry",
+  "url": "https://pubs.rsc.org",
+  "category": "journals",
+  "subjects": [
+   "chemistry"
+  ],
+  "description": {
+   "en": "Chemical science journals, several of them open.",
+   "ur": "کیمیائی علوم کے جرائد، جن میں سے کچھ مفت ہیں۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r11",
+  "name": "Project MUSE",
+  "url": "https://muse.jhu.edu",
+  "category": "journals",
+  "subjects": [
+   "english",
+   "urdu",
+   "sociology",
+   "finearts"
+  ],
+  "description": {
+   "en": "Humanities journals and scholarly books.",
+   "ur": "انسانی علوم کے جرائد اور علمی کتابیں۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r12",
+  "name": "Cambridge Core",
+  "url": "https://www.cambridge.org/core",
+  "category": "journals",
+  "subjects": [
+   "english",
+   "economics",
+   "mathematics",
+   "islamic"
+  ],
+  "description": {
+   "en": "Cambridge journals and books.",
+   "ur": "کیمبرج کے جرائد اور کتابیں۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r13",
+  "name": "Oxford Academic",
+  "url": "https://academic.oup.com",
+  "category": "journals",
+  "subjects": [
+   "islamic",
+   "economics",
+   "english",
+   "statistics"
+  ],
+  "description": {
+   "en": "Oxford University Press journals.",
+   "ur": "آکسفورڈ یونیورسٹی پریس کے جرائد۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r14",
+  "name": "Sage Journals",
+  "url": "https://journals.sagepub.com",
+  "category": "journals",
+  "subjects": [
+   "psychology",
+   "sociology",
+   "education",
+   "business"
+  ],
+  "description": {
+   "en": "Social science and health journals.",
+   "ur": "سماجی علوم اور صحت کے جرائد۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r15",
+  "name": "ProQuest Ebook Central",
+  "url": "https://ebookcentral.proquest.com",
+  "category": "ebooks",
+  "subjects": [
+   "english",
+   "business",
+   "education",
+   "cs",
+   "psychology"
+  ],
+  "description": {
+   "en": "Academic e-books to read online.",
+   "ur": "آن لائن مطالعے کے لیے علمی ای کتابیں۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r16",
+  "name": "EBSCOhost",
+  "url": "https://search.ebscohost.com",
+  "category": "index",
+  "subjects": [
+   "business",
+   "psychology",
+   "education",
+   "homeec"
+  ],
+  "description": {
+   "en": "Article search across many publishers.",
+   "ur": "متعدد ناشرین کے مضامین کی تلاش۔"
+  },
+  "access": "campus"
+ },
+ {
+  "id": "r17",
+  "name": "Pakistan Research Repository",
+  "url": "https://prr.hec.gov.pk",
+  "category": "theses",
+  "subjects": [
+   "english",
+   "urdu",
+   "islamic",
+   "chemistry",
+   "education"
+  ],
+  "description": {
+   "en": "PhD and MPhil theses from Pakistani universities.",
+   "ur": "پاکستانی جامعات کے پی ایچ ڈی اور ایم فل مقالات۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r18",
+  "name": "HEC Digital Library",
+  "url": "https://www.digitallibrary.edu.pk",
+  "category": "index",
+  "subjects": [
+   "english",
+   "economics",
+   "cs",
+   "chemistry",
+   "sociology"
+  ],
+  "description": {
+   "en": "The national programme that provides subscribed databases.",
+   "ur": "سبسکرائب شدہ ڈیٹا بیسز فراہم کرنے والا قومی پروگرام۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r19",
+  "name": "DOAJ",
+  "url": "https://doaj.org",
+  "category": "journals",
+  "subjects": [
+   "sociology",
+   "education",
+   "botany",
+   "cs",
+   "homeec"
+  ],
+  "description": {
+   "en": "Directory of trustworthy open-access journals.",
+   "ur": "مستند مفت جرائد کی ڈائریکٹری۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r20",
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov",
+  "category": "index",
+  "subjects": [
+   "zoology",
+   "botany",
+   "psychology",
+   "homeec"
+  ],
+  "description": {
+   "en": "Biomedical and life science citations.",
+   "ur": "حیاتیاتی اور طبی تحقیق کے حوالہ جات۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r21",
+  "name": "arXiv",
+  "url": "https://arxiv.org",
+  "category": "journals",
+  "subjects": [
+   "mathematics",
+   "statistics",
+   "cs"
+  ],
+  "description": {
+   "en": "Preprints in mathematics, computing and statistics.",
+   "ur": "ریاضی، کمپیوٹنگ اور شماریات کے پری پرنٹ۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r22",
+  "name": "Project Gutenberg",
+  "url": "https://www.gutenberg.org",
+  "category": "ebooks",
+  "subjects": [
+   "english",
+   "urdu"
+  ],
+  "description": {
+   "en": "Free e-books that are out of copyright.",
+   "ur": "کاپی رائٹ سے آزاد مفت ای کتابیں۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r23",
+  "name": "Rekhta",
+  "url": "https://www.rekhta.org",
+  "category": "ebooks",
+  "subjects": [
+   "urdu",
+   "saraiki"
+  ],
+  "description": {
+   "en": "Urdu poetry, dictionaries and digitised books.",
+   "ur": "اردو شاعری، لغات اور ڈیجیٹل کتابیں۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r24",
+  "name": "Directory of Open Access Books",
+  "url": "https://www.doabooks.org",
+  "category": "ebooks",
+  "subjects": [
+   "islamic",
+   "sociology",
+   "finearts",
+   "education",
+   "economics"
+  ],
+  "description": {
+   "en": "Peer-reviewed scholarly books, free to read.",
+   "ur": "مفت پڑھنے کے لیے مستند علمی کتابیں۔"
+  },
+  "access": "open"
+ },
+ {
+  "id": "r25",
+  "name": "Internet Archive",
+  "url": "https://archive.org",
+  "category": "ebooks",
+  "subjects": [
+   "urdu",
+   "saraiki",
+   "finearts",
+   "islamic",
+   "english"
+  ],
+  "description": {
+   "en": "Scanned books, audio and historic material.",
+   "ur": "اسکین شدہ کتابیں، آڈیو اور تاریخی مواد۔"
+  },
+  "access": "open"
+ }
+]

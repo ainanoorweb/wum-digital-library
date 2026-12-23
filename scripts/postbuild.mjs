@@ -33,6 +33,12 @@ const pages = [
     title: `${b.titleLatin ?? b.title} by ${b.authorLatin ?? b.author}`,
     text: b.description.en,
   })),
+  // Reader links get a file too, so opening one directly answers 200 rather than 404.
+  ...[
+    ...json('src/data/books.json').filter((b) => b.textId),
+    ...json('src/data/theses.json').filter((x) => x.fullText),
+    ...json('src/data/papers.json'),
+  ].map((x) => ({ path: `/my/reader/${x.id}`, title: 'Reader', text: meta.home, hidden: true })),
 ];
 const swap = (doc, re, value) => {
   if (!re.test(doc)) throw new Error(`index.html is missing ${re}`);

@@ -27,4 +27,4 @@
 - [x] 5. Services, events, news, gift a book, about pages, accessibility panel
 - [x] 6. Demo sign-in, My Library, reader, bookings, thesis, circles, librarian desk
 - [x] 7. Rehnuma, offline support, Lite mode, SEO, performance, tests
-- [ ] 8. Deploy
+- [x] 8. Deploy
